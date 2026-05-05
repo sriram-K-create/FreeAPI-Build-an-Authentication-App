@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Auth App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="min-h-screen text-slate-900">
+
+<div class="relative min-h-screen overflow-hidden">
+  <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.5),transparent_55%)]"></div>
+  <div class="absolute -top-24 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full bg-blue-300/30 blur-3xl"></div>
+  <div class="absolute bottom-0 right-0 h-80 w-80 rounded-full bg-emerald-200/35 blur-3xl"></div>
+
+  <div class="relative flex min-h-screen items-center justify-center px-4 py-10">
+    <div class="grid w-full max-w-6xl gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
+      <section class="flex items-center">
+        <div class="max-w-xl">
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white/70 px-4 py-2 text-sm font-medium text-blue-700 shadow-sm backdrop-blur">
+            <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+            Secure access, modern design
+          </div>
+          <h1 class="text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">
+            A cleaner way to sign in and create accounts.
+          </h1>
+          <p class="mt-5 max-w-lg text-lg leading-8 text-slate-600">
+            Fast authentication, a polished interface, and a dashboard that feels more like a product than a demo.
+          </p>
+          <div class="mt-8 grid gap-4 sm:grid-cols-3">
+            <div class="rounded-2xl border border-white/80 bg-white/60 p-4 shadow-sm backdrop-blur">
+              <p class="text-sm font-medium text-slate-500">Security</p>
+              <p class="mt-1 text-lg font-semibold text-slate-900">Protected flow</p>
+            </div>
+            <div class="rounded-2xl border border-white/80 bg-white/60 p-4 shadow-sm backdrop-blur">
+              <p class="text-sm font-medium text-slate-500">Speed</p>
+              <p class="mt-1 text-lg font-semibold text-slate-900">Instant feedback</p>
+            </div>
+            <div class="rounded-2xl border border-white/80 bg-white/60 p-4 shadow-sm backdrop-blur">
+              <p class="text-sm font-medium text-slate-500">Experience</p>
+              <p class="mt-1 text-lg font-semibold text-slate-900">Designed for clarity</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="flex items-center justify-center">
+        <div class="w-full max-w-md rounded-[2rem] card p-6 sm:p-8">
+          <div class="mb-6 flex items-center justify-between">
+            <div>
+              <p class="text-sm font-semibold uppercase tracking-[0.18em] text-blue-600">Welcome back</p>
+              <h2 class="mt-2 text-2xl font-bold text-slate-900">Sign in or register</h2>
+            </div>
+            <div class="h-12 w-12 rounded-2xl accent-line shadow-lg"></div>
+          </div>
+
+          <div class="grid gap-5">
+            <form id="loginForm" class="rounded-3xl border border-slate-200/80 bg-white/85 p-5 shadow-sm">
+              <h2 class="text-lg font-bold text-slate-900">Login</h2>
+              <p class="mt-1 text-sm text-slate-500">Return to your dashboard in seconds.</p>
+              <div class="mt-4 space-y-3">
+                <input id="loginUsername" placeholder="Username" class="field w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-900 placeholder:text-slate-400" required/>
+                <input id="loginPassword" type="password" placeholder="Password" class="field w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-900 placeholder:text-slate-400" required/>
+                <button class="cta w-full rounded-xl bg-slate-900 px-4 py-3 font-semibold text-white">Login</button>
+                <p id="loginMsg" class="min-h-5 text-sm text-slate-600"></p>
+              </div>
+            </form>
+
+            <form id="registerForm" class="rounded-3xl border border-slate-200/80 bg-white/85 p-5 shadow-sm">
+              <h2 class="text-lg font-bold text-slate-900">Register</h2>
+              <p class="mt-1 text-sm text-slate-500">Create an account with a polished onboarding flow.</p>
+              <div class="mt-4 space-y-3">
+                <input id="regEmail" placeholder="Email" class="field w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-900 placeholder:text-slate-400" required/>
+                <input id="regUsername" placeholder="Username" class="field w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-900 placeholder:text-slate-400" required/>
+                <input id="regPassword" type="password" placeholder="Password" class="field w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-900 placeholder:text-slate-400" required/>
+                <button class="cta w-full rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 px-4 py-3 font-semibold text-white">Register</button>
+                <p id="registerMsg" class="min-h-5 text-sm text-slate-600"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

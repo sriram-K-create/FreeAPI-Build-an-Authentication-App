@@ -1,0 +1,57 @@
+ :root {
+  color-scheme: light;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(59, 130, 246, 0.28), transparent 32%),
+    radial-gradient(circle at top right, rgba(16, 185, 129, 0.24), transparent 26%),
+    linear-gradient(135deg, #f8fbff 0%, #eef4ff 48%, #f9fbfd 100%);
+}
+
+.card,
+.panel {
+  backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.12);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.field {
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.field:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.14);
+  transform: translateY(-1px);
+}
+
+.cta,
+.action {
+  transition: transform 160ms ease, box-shadow 160ms ease, filter 160ms ease;
+}
+
+.cta {
+  box-shadow: 0 12px 24px rgba(37, 99, 235, 0.22);
+}
+
+.action {
+  box-shadow: 0 12px 24px rgba(239, 68, 68, 0.22);
+}
+
+.cta:hover,
+.action:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.02);
+}
+
+.accent-line {
+  background: linear-gradient(90deg, #2563eb, #14b8a6);
+}
+
+.soft-badge {
+  background: linear-gradient(90deg, rgba(37, 99, 235, 0.12), rgba(20, 184, 166, 0.12));
+}

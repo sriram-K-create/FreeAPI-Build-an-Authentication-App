@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="min-h-screen text-slate-900">
+
+<div class="relative min-h-screen overflow-hidden px-4 py-8 sm:px-6 lg:px-8">
+  <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.5),transparent_55%)]"></div>
+  <div class="absolute left-0 top-0 h-72 w-72 rounded-full bg-blue-300/25 blur-3xl"></div>
+  <div class="absolute bottom-0 right-0 h-80 w-80 rounded-full bg-emerald-200/30 blur-3xl"></div>
+
+  <div class="relative mx-auto flex min-h-[calc(100vh-4rem)] w-full max-w-6xl items-center justify-center">
+    <div class="grid w-full gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-10">
+      <section class="flex items-center">
+        <div class="max-w-xl">
+          <div class="soft-badge inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold text-blue-700">
+            <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+            Signed in successfully
+          </div>
+          <h1 class="mt-5 text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">
+            Your dashboard feels calmer and more polished.
+          </h1>
+          <p class="mt-4 max-w-xl text-lg leading-8 text-slate-600">
+            The layout gives your account data a cleaner frame, with enough visual weight to feel like a finished product.
+          </p>
+        </div>
+      </section>
+
+      <section class="flex items-center justify-center">
+        <div class="panel w-full max-w-2xl rounded-[2rem] p-6 sm:p-8">
+          <div class="flex flex-col gap-4 border-b border-slate-200/80 pb-5 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <p class="text-sm font-semibold uppercase tracking-[0.18em] text-blue-600">Account</p>
+              <h2 class="mt-2 text-2xl font-bold text-slate-900">Dashboard</h2>
+            </div>
+            <button id="logoutBtn" class="action rounded-xl bg-gradient-to-r from-rose-500 to-red-500 px-5 py-3 font-semibold text-white">Logout</button>
+          </div>
+
+          <div class="mt-6 grid gap-4 sm:grid-cols-3">
+            <div class="rounded-2xl border border-slate-200/80 bg-white/80 p-4 shadow-sm">
+              <p class="text-sm font-medium text-slate-500">Status</p>
+              <p class="mt-1 text-lg font-semibold text-slate-900">Active</p>
+            </div>
+            <div class="rounded-2xl border border-slate-200/80 bg-white/80 p-4 shadow-sm">
+              <p class="text-sm font-medium text-slate-500">Session</p>
+              <p class="mt-1 text-lg font-semibold text-slate-900">Protected</p>
+            </div>
+            <div class="rounded-2xl border border-slate-200/80 bg-white/80 p-4 shadow-sm">
+              <p class="text-sm font-medium text-slate-500">Interface</p>
+              <p class="mt-1 text-lg font-semibold text-slate-900">Refined</p>
+            </div>
+          </div>
+
+          <div class="mt-6 rounded-3xl border border-slate-200/80 bg-slate-950 p-5 text-slate-100 shadow-xl">
+            <div class="mb-4 flex items-center justify-between">
+              <p class="text-sm font-semibold uppercase tracking-[0.18em] text-slate-400">User info</p>
+              <div class="flex gap-2">
+                <span class="h-3 w-3 rounded-full bg-rose-400"></span>
+                <span class="h-3 w-3 rounded-full bg-amber-300"></span>
+                <span class="h-3 w-3 rounded-full bg-emerald-400"></span>
+              </div>
+            </div>
+            <pre id="userInfo" class="max-h-[28rem] overflow-auto whitespace-pre-wrap break-words rounded-2xl bg-white/5 p-4 text-sm leading-6 text-slate-100"></pre>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="./js/dashboard.js"></script>
+</body>
+</html>
